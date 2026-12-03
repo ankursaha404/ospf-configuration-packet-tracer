@@ -10,7 +10,7 @@ The main objective is to establish communication between the two LANs using OSPF
 
 ## Network Topology
 
-![OSPF Network Topology](screenshots/ospf-topology.png)
+![OSPF Network Topology](screenshots/topology.png)
 
 ## Network Devices
 
